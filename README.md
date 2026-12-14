@@ -1,12 +1,11 @@
 # Customer Retention and Cohort Analysis
 
-Monthly cohort retention, repeat-purchase rate and RFM segmentation on the Online Retail II dataset, using Python, SQL (SQLite) and Power BI.
+Monthly cohort retention, repeat-purchase rate, and RFM segmentation on the Online Retail II dataset, using Python, SQL (SQLite), and Pandas.
 ## What it does
 - Cleans transactions (cancellations, returns, missing customers, duplicates)
 - SQL KPIs: customers, orders, revenue, average order value, repeat rate
 - Monthly cohort retention with CTEs and a window function (FIRST_VALUE)
 - RFM segmentation (Champions, At Risk, New / Promising, Lost)
-- Exports CSVs for a Power BI / Tableau dashboard
 
 ## Findings
 1. 72.4% of customers made repeat purchases, showing strong overall customer retention.
